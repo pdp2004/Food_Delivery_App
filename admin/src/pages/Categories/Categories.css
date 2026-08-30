@@ -1,0 +1,233 @@
+.categories-page {
+  flex: 1;
+  padding: 30px 4%;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.categories-header {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.categories-header h3 {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
+.categories-header .subtitle {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+.categories-content {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 40px;
+  align-items: start;
+}
+
+/* Form Styling */
+.add-category-form {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-shadow: var(--shadow-sm);
+}
+
+.add-category-form h4 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.upload-image-box p {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.image-upload-label {
+  width: 120px;
+  height: 120px;
+  border: 2px dashed var(--border);
+  border-radius: var(--radius-sm);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  overflow: hidden;
+  transition: var(--transition-fast);
+}
+
+.image-upload-label:hover {
+  border-color: var(--primary);
+}
+
+.image-upload-label img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.upload-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-light);
+  font-size: 0.8rem;
+  text-align: center;
+  padding: 10px;
+}
+
+.upload-placeholder i {
+  font-size: 1.8rem;
+  color: var(--primary-light);
+}
+
+.add-category-form .form-group label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 6px;
+}
+
+.add-category-form .form-group input {
+  padding: 10px 14px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  outline: none;
+  font-size: 0.92rem;
+  transition: var(--transition-fast);
+  background: var(--bg-card);
+  color: var(--text-primary);
+}
+
+.add-category-form .form-group input:focus {
+  border-color: var(--primary);
+}
+
+.submit-btn {
+  background-color: var(--primary);
+  border: none;
+  color: white;
+  padding: 12px;
+  border-radius: 6px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: var(--transition-fast);
+}
+
+.submit-btn:hover {
+  background-color: var(--primary-hover);
+}
+
+/* List Styling */
+.categories-list-container {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+  min-height: 400px;
+}
+
+.categories-list-container h4 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 20px;
+}
+
+.empty-msg {
+  color: var(--text-light);
+  font-style: italic;
+}
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.category-card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-app);
+  transition: var(--transition-fast);
+}
+
+.category-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+}
+
+.cat-img-wrapper {
+  height: 120px;
+  width: 100%;
+  border-bottom: 1px solid var(--border);
+}
+
+.cat-img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cat-info {
+  padding: 12px;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--text-primary);
+}
+
+.btn-delete {
+  background: transparent;
+  border: none;
+  color: var(--text-light);
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: var(--transition-fast);
+}
+
+.btn-delete:hover {
+  color: var(--danger);
+}
+
+.categories-loading {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  min-height: 400px;
+  color: var(--text-secondary);
+}
+
+.loading-icon {
+  font-size: 2.5rem;
+  color: var(--primary);
+}
+
+@media (max-width: 900px) {
+  .categories-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}

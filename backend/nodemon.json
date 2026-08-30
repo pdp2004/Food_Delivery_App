@@ -1,0 +1,14 @@
+{
+  "watch": [
+    "index.js",
+    "config/**/*.js",
+    "middleware/**/*.js",
+    "models/**/*.js",
+    "routes/**/*.js"
+  ],
+  "ext": "js,json",
+  "ignore": [
+    "node_modules",
+    "test_db.js"
+  ]
+}

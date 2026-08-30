@@ -1,0 +1,94 @@
+/* --- Global Footer Settings --- */
+.footer {
+    background-color: #212529;
+    /* Dark contrast background */
+    color: #f8f9fa;
+    padding: 60px 20px 20px;
+    font-family: inherit;
+    margin-top: auto;
+    /* Pushes footer to bottom if container is flex-column */
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* --- Multi-Column Grid --- */
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+/* --- Column Styling --- */
+.footer-col h5 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer-col h5 i {
+    color: #e23744;
+    /* Brand Red */
+    font-size: 1.1rem;
+}
+
+.brand-col p {
+    color: #adb5bd;
+    line-height: 1.6;
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+/* --- Links & Hover Effects --- */
+.footer-col a {
+    display: block;
+    color: #adb5bd;
+    text-decoration: none;
+    margin-bottom: 12px;
+    font-size: 0.95rem;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.footer-col a:hover {
+    color: #e23744;
+    transform: translateX(5px);
+    /* Gentle slide right on hover */
+}
+
+/* Specifically target social icons to align uniformly */
+.footer-col a i {
+    width: 20px;
+    margin-right: 8px;
+    text-align: center;
+}
+
+/* --- Bottom Copyright Section --- */
+.footer-bottom {
+    border-top: 1px solid #343a40;
+    padding-top: 25px;
+    text-align: center;
+    color: #adb5bd;
+    font-size: 0.9rem;
+}
+
+.footer-bottom p {
+    margin: 0;
+}
+
+/* --- Responsive adjustments for smaller screens --- */
+@media screen and (max-width: 768px) {
+    .footer {
+        padding: 40px 20px 20px;
+    }
+
+    .footer-content {
+        gap: 30px;
+    }
+}

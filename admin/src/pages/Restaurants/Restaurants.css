@@ -1,0 +1,225 @@
+.restaurants-page {
+  flex: 1;
+  padding: 30px 4%;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.restaurants-header {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.restaurants-header h3 {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
+.restaurants-header .subtitle {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+/* Loading state */
+.restaurants-loading {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  min-height: 400px;
+  color: var(--text-secondary);
+}
+
+.loading-icon {
+  font-size: 2.5rem;
+  color: var(--primary);
+}
+
+.list-empty {
+  color: var(--text-light);
+  font-size: 1rem;
+  text-align: center;
+  padding: 40px 0;
+}
+
+/* Table Style */
+.restaurants-list-container {
+  background-color: var(--bg-card);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+  padding: 10px 20px;
+}
+
+.restaurants-table {
+  display: flex;
+  flex-direction: column;
+}
+
+.restaurants-table-header {
+  display: grid;
+  grid-template-columns: 1fr 2fr 2fr 1fr 1fr 1.5fr;
+  align-items: center;
+  padding: 15px 10px;
+  border-bottom: 1px solid var(--border);
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.restaurants-table-row {
+  display: grid;
+  grid-template-columns: 1fr 2fr 2fr 1fr 1fr 1.5fr;
+  align-items: center;
+  padding: 15px 10px;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.9rem;
+  color: var(--text-primary);
+  transition: var(--transition-fast);
+}
+
+.restaurants-table-row:last-child {
+  border-bottom: none;
+}
+
+.restaurants-table-row:hover {
+  background-color: var(--bg-app);
+}
+
+.rest-img-wrapper {
+  width: 55px;
+  height: 45px;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+
+.rest-img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.rest-name {
+  font-weight: 600;
+}
+
+.rest-cuisine {
+  color: var(--text-secondary);
+}
+
+.rest-rating {
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.text-warning {
+  color: var(--warning);
+}
+
+.badge {
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 6px;
+  display: inline-block;
+}
+
+.badge-approved {
+  background-color: var(--success-light);
+  color: var(--success);
+}
+
+.badge-rejected {
+  background-color: var(--danger-light);
+  color: var(--danger);
+}
+
+.badge-pending {
+  background-color: var(--warning-light);
+  color: var(--warning);
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* Action button styles */
+.rest-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.btn-action {
+  border: none;
+  font-size: 0.9rem;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: var(--transition-fast);
+}
+
+.btn-approve {
+  background-color: var(--success-light);
+  color: var(--success);
+}
+
+.btn-approve:hover {
+  background-color: var(--success);
+  color: white;
+}
+
+.btn-reject {
+  background-color: var(--warning-light);
+  color: var(--warning);
+}
+
+.btn-reject:hover {
+  background-color: var(--warning);
+  color: white;
+}
+
+.btn-delete {
+  background-color: var(--danger-light);
+  color: var(--danger);
+}
+
+.btn-delete:hover {
+  background-color: var(--danger);
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .restaurants-table-header {
+    display: none;
+  }
+  .restaurants-table-row {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    padding: 20px 10px;
+  }
+  .rest-img-wrapper {
+    width: 80px;
+    height: 60px;
+  }
+  .text-center {
+    text-align: left;
+  }
+  .rest-actions {
+    justify-content: flex-start;
+  }
+}

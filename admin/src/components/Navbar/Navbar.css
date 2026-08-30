@@ -1,0 +1,93 @@
+/* Container styling */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 40px;
+    background-color: var(--bg-card);
+    border-bottom: 1px solid var(--border);
+    box-shadow: var(--shadow-sm);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+/* Logo styling */
+.navbar-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--primary);
+    cursor: pointer;
+    transition: var(--transition-fast);
+}
+
+.navbar-logo:hover {
+    transform: translateY(-1px);
+    opacity: 0.95;
+}
+
+.navbar-logo i {
+    font-size: 26px;
+    color: var(--primary);
+}
+
+.navbar-logo h1 {
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    margin: 0;
+    color: var(--text-primary);
+}
+
+/* Button Base Styles */
+.navbar-actions .btn {
+    padding: 9px 22px;
+    border: none;
+    border-radius: var(--radius-sm);
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition-fast);
+}
+
+/* Specific Button Styles */
+.login-btn {
+    background-color: transparent;
+    color: var(--primary);
+    border: 1.5px solid var(--primary) !important;
+}
+
+.login-btn:hover {
+    background-color: var(--primary);
+    color: var(--bg-card);
+}
+
+.logout-btn {
+    background-color: var(--bg-app);
+    color: var(--text-secondary);
+    border: 1.5px solid var(--border) !important;
+}
+
+.logout-btn:hover {
+    background-color: var(--danger-light);
+    color: var(--danger);
+    border-color: var(--danger) !important;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 600px) {
+    .navbar {
+        padding: 12px 20px;
+    }
+
+    .navbar-logo h1 {
+        font-size: 18px;
+    }
+
+    .navbar-actions .btn {
+        padding: 7px 14px;
+        font-size: 13px;
+    }
+}
